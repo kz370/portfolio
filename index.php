@@ -60,8 +60,8 @@ $projects = [
     ],
     [
         'title' => 'KEncrypt',
-        'description' => 'PHP extension for encrypting and obfuscating source code in production-critical environments.',
-        'type' => 'Open Source PHP Extension'
+        'description' => 'Free PHP extension that encrypts and obfuscates source code and executes it from memory at runtime.',
+        'type' => 'Free PHP Extension'
     ],
     [
         'title' => 'kz370/krayin-multi-tenancy',
