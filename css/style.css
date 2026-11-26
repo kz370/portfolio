@@ -218,6 +218,7 @@ ul{list-style:none}
 
 /* PROJECTS GRID */
 .projects-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.projects-grid.two{grid-template-columns:repeat(2,1fr)}
 .p-card{background:#fff;border:1px solid var(--border);border-radius:18px;padding:18px;box-shadow:var(--shadow-sm);transition:transform .25s var(--ease), box-shadow .25s, border-color .2s}
 .p-card:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-color:rgba(37,99,235,.18)}
 .p-card.highlight-card{background:linear-gradient(180deg,#EFF6FF 0%, #fff 85%);border-color:#BFDBFE}
@@ -302,7 +303,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--primary);outline-of
   .span-6,.span-4,.span-3{grid-column:span 1}
   .two-col{grid-template-columns:1fr}
   .exp-grid{grid-template-columns:1fr}
-  .projects-grid{grid-template-columns:1fr}
+  .projects-grid,.projects-grid.two{grid-template-columns:1fr}
   .contact-pills{justify-content:start}
 }
 @media(max-width:480px){
