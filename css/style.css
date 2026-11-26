@@ -241,6 +241,15 @@ ul{list-style:none}
 .p-link{display:inline-flex;margin-top:12px;font-weight:700;font-size:13px;color:var(--primary)}
 .p-link:hover{color:var(--primary-dark)}
 
+/* PROJECT GROUPS */
+.group-label{display:flex;align-items:center;gap:10px;font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--fg-soft);margin:36px 0 14px}
+.group-label::after{content:'';flex:1;height:1px;background:var(--border)}
+.group-label span{font-size:10.5px;letter-spacing:.05em;border:1px solid var(--border);border-radius:999px;padding:2px 8px;color:var(--fg-soft)}
+.os-block{margin-top:56px;padding-top:28px;border-top:1px solid var(--border)}
+.os-head p{margin-top:6px;font-size:14px;color:var(--fg-soft)}
+.os-block .group-label{margin-top:28px}
+.os-head + .group-label{margin-top:16px}
+
 /* FOOTER */
 .footer{background:#EDF1F7;color:var(--fg-soft);padding:40px 0 24px;margin-top:24px;border-top:1px solid var(--border)}
 .footer-cta{display:grid;grid-template-columns:1.2fr .8fr;gap:24px;align-items:center;background:var(--card);border:1px solid var(--border);border-radius:20px;padding:24px;box-shadow:var(--shadow-sm)}

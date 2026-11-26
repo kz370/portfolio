@@ -36,6 +36,24 @@ $projects = [
         'link' => 'https://wordpress.org/plugins/anypage-header-footer-for-elementor'
     ],
     [
+        'title' => 'Open Local Server',
+        'description' => 'Free, open source Windows dev environment: runtimes, sites, databases, trusted HTTPS, Docker and an MCP server.',
+        'type' => 'Open Source Desktop App',
+        'link' => 'https://kz370.github.io/OpenLocalServer/'
+    ],
+    [
+        'title' => 'Open Local Assistant',
+        'description' => 'Free, open source desktop AI assistant for Windows: chat, voice, hands-free calls and dictation, local or hosted.',
+        'type' => 'Open Source Desktop App',
+        'link' => 'https://kz370.github.io/OpenLocalAssistant/'
+    ],
+    [
+        'title' => 'Open Local Dictation',
+        'description' => 'Free, open source dictation for Windows. Whisper runs on your PC and types into the app you were using.',
+        'type' => 'Open Source Desktop App',
+        'link' => 'https://kz370.github.io/OpenLocalDictation/'
+    ],
+    [
         'title' => 'kz370/jwt-auth',
         'description' => 'Open source JWT authentication package for Laravel APIs with token rotation and refresh flows.',
         'type' => 'Open Source Package'
