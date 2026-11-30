@@ -145,7 +145,7 @@ $languages = [
                 <h1 class="hero-name"><?php echo $config['name']; ?></h1>
                 <h2 class="hero-title"><?php echo $config['title']; ?></h2>
                 <p class="hero-description">
-                    Full Stack PHP Developer with 6 years of experience designing and leading Laravel and WordPress-based 
+                    Full Stack PHP Developer with 6 years of experience designing and building Laravel and WordPress-based
                     production systems. Specialized in scalable backend architecture, SaaS platform development, 
                     RESTful API design, secure coding practices, authentication systems, AI integrations, and system scalability.
                 </p>
@@ -291,7 +291,7 @@ $languages = [
         <div class="container">
             <div class="footer-content">
                 <h2><?php echo $config['name']; ?></h2>
-                <p>Full Stack PHP Developer | Laravel Expert | SaaS Architect</p>
+                <p>Full Stack PHP Developer | Laravel Expert | SaaS Backend</p>
                 
                 <div class="social-links">
                     <a href="<?php echo $config['email']; ?>" class="social-link" target="_blank">&#9993;</a>
