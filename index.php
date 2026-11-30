@@ -78,7 +78,7 @@ $experience = [
         'duration' => '03/2020 - 05/2026',
         'location' => 'Cairo, Egypt',
         'achievements' => [
-            'Led backend architecture decisions and developed scalable Laravel applications and RESTful APIs for mobile and SaaS platforms serving thousands of active users.',
+            'Backend developer: worked on architecture decisions and developed scalable Laravel applications and RESTful APIs for mobile and SaaS platforms serving thousands of active users.',
             'Built and maintained ERP and CRM systems, including multi-tenant CRM architectures with full client data isolation and role-based authorization.',
             'Implemented secure coding practices including JWT and OAuth2 authentication, authorization layers, and data protection mechanisms.',
             'Optimized and refactored legacy systems to improve performance, maintainability, and scalability.',
@@ -143,7 +143,7 @@ $languages = [
                 <h1 class="hero-name"><?php echo $config['name']; ?></h1>
                 <h2 class="hero-title"><?php echo $config['title']; ?></h2>
                 <p class="hero-description">
-                    Full Stack PHP Developer with 5+ years of experience designing and leading Laravel and WordPress-based 
+                    Full Stack PHP Developer with 6 years of experience designing and leading Laravel and WordPress-based 
                     production systems. Specialized in scalable backend architecture, SaaS platform development, 
                     RESTful API design, secure coding practices, authentication systems, AI integrations, and system scalability.
                 </p>

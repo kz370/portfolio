@@ -68,7 +68,7 @@ portfolio/
 
 ### Professional Experience
 - Full Stack PHP Developer at Codenesslab (03/2020 - 05/2026)
-- Led backend architecture decisions for scalable Laravel applications
+- Backend developer on architecture decisions for scalable Laravel applications
 - Built multi-tenant ERP and CRM systems
 - Managed production Linux servers and CI/CD pipelines
 
